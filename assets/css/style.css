@@ -162,9 +162,10 @@ a:hover {
   margin: 0 auto 20px;
 }
 
+.tool-search-box input[type="text"],
 .tool-search-box input {
   width: 100%;
-  padding: 14px 20px 14px 48px;
+  padding: 14px 20px 14px 52px !important;
   font-size: 0.98rem;
   font-family: inherit;
   border: 2px solid var(--border);
@@ -182,12 +183,14 @@ a:hover {
 
 .tool-search-box .search-icon {
   position: absolute;
-  left: 18px;
+  left: 20px;
   top: 50%;
   transform: translateY(-50%);
   color: var(--ink-muted);
   display: flex;
   align-items: center;
+  pointer-events: none;
+  z-index: 2;
 }
 
 .category-tabs {
